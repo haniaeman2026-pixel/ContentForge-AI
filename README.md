@@ -73,3 +73,7 @@ See `docs/CICD_GUIDE.md` for a step-by-step implementation plan.
 
 ## Important research note
 The Research Agent uses a web-search tool and should include source URLs in its research output. The Editor is instructed to flag unsupported claims rather than invent evidence. Always independently verify high-stakes claims before publication.
+
+## CI/CD Deployment Verification
+
+Automated testing and deployment pipeline verified.
