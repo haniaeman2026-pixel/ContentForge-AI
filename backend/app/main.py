@@ -147,3 +147,5 @@ async def generate_stream(request: GenerateRequest):
 @app.post("/api/export", response_class=PlainTextResponse)
 def export_report(payload: GenerateResponse):
     return payload.to_markdown()
+
+# Backend auto-deployment verification
